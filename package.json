@@ -1,0 +1,25 @@
+{
+  "name": "claude-hevy-coach",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Claude as your personal strength coach for Hevy — reads your real training history, programs your next workout, and writes it into the Hevy app as a routine you tap to start.",
+  "license": "MIT",
+  "scripts": {
+    "doctor": "tsx src/doctor.ts",
+    "mcp": "tsx src/mcp/server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.0"
+  }
+}
